@@ -1,0 +1,19 @@
+{
+  "Actor/Pack/Weapon_Lsheath_047.bactorpack": 9040,
+  "Actor/Pack/Weapon_Sheath_047.bactorpack": 17616,
+  "Model/Weapon_Bow_033.Tex.bfres": 3550962,
+  "Model/Weapon_Bow_033.bfres": 953792,
+  "Model/Weapon_Lsheath_047.Tex.bfres": 3550962,
+  "Model/Weapon_Lsheath_047.bfres": 1359218,
+  "Model/Weapon_Lsword_047.Tex.bfres": 10595672,
+  "Model/Weapon_Lsword_047.bfres": 380786,
+  "Model/Weapon_Sheath_047.Tex.bfres": 9713148,
+  "Model/Weapon_Sheath_047.bfres": 1871016,
+  "Model/Weapon_Shield_033.Tex.bfres": 8835784,
+  "Model/Weapon_Shield_033.bfres": 1088535,
+  "Model/Weapon_Spear_047.Tex.bfres": 4428325,
+  "Model/Weapon_Spear_047.bfres": 1148745,
+  "Model/Weapon_Sword_047.Tex.bfres": 8010031,
+  "Model/Weapon_Sword_047.bfres": 471103,
+  "Physics/Cloth/Weapon_Sheath_047/Weapon_Sheath_047.hkcl": 0
+}
